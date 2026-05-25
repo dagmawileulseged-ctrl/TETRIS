@@ -1,0 +1,39 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+game
+main
+
+# Object files
+*.o
+*.obj
+
+# Debug symbols
+*.dsym
+*.pdb
+
+# Build output
+obj/
+build/
+bin/
+
+# Runtime data (reset on each play)
+highscore.txt
+
+# Windows DLLs (MinGW runtime — users should install their own)
+libgcc_s_dw2-1.dll
+libstdc++-6.dll
+libwinpthread-1.dll
+
+# IDE / Editor
+.vscode/
+*.code-workspace
+*.suo
+*.user
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
