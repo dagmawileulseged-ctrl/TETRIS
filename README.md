@@ -2,10 +2,7 @@
 
 A classic Tetris clone built in C++ using the [Raylib](https://www.raylib.com/) game library. Runs on Windows (tested on Windows 10 and 11).
 
-<p align="center">
-  <img src="preview.jpg" alt="Tetris gameplay preview" width="500">
-</p>
-
+https://github.com/dagmawileulseged-ctrl/tetris/blob/main/demo.mp4
 ---
 
 ## Features
